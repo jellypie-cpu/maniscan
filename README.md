@@ -1,2 +1,0 @@
-# maniscan
-demo
